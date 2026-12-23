@@ -45,6 +45,8 @@ Repositori ini dibuat untuk memenuhi **Tugas Akhir Mata Kuliah Desain Web (Deswe
 ├── package.json
 └── vite.config.js
 
+---
+
 ## Quick Start
 
 > **Requirements:** Node.js (LTS) and Git.
@@ -63,3 +65,6 @@ cd DESWEB_CARWASH
 npm install
 npm run dev
 npm run build
+
+---
+
