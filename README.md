@@ -33,7 +33,7 @@ Repositori ini dibuat untuk memenuhi **Tugas Akhir Mata Kuliah Desain Web (Deswe
 
 ## 📁 Struktur Proyek (Ringkas)
 
-```text
+~~~text
 ├── public/                 # Aset gambar/ikon (.png, favicon)
 ├── src/
 │   ├── assets/             # Style global
@@ -44,27 +44,26 @@ Repositori ini dibuat untuk memenuhi **Tugas Akhir Mata Kuliah Desain Web (Deswe
 ├── index.html
 ├── package.json
 └── vite.config.js
+~~~
 
----
-
-## Quick Start
+## 🚀 Quick Start
 
 > **Requirements:** Node.js (LTS) and Git.
 
 | Environment | Command |
 | :--- | :--- |
-| **macOS / Linux / Git Bash** | `git clone [https://github.com/11241069-oss/DESWEB_CARWASH.git](https://github.com/11241069-oss/DESWEB_CARWASH.git) && cd DESWEB_CARWASH && npm install && npm run dev` |
-| **Windows PowerShell** | `git clone [https://github.com/11241069-oss/DESWEB_CARWASH.git](https://github.com/11241069-oss/DESWEB_CARWASH.git); cd DESWEB_CARWASH; npm install; npm run dev` |
+| **macOS / Linux / Git Bash** | `git clone https://github.com/11241069-oss/DESWEB_CARWASH.git && cd DESWEB_CARWASH && npm install && npm run dev` |
+| **Windows PowerShell** | `git clone https://github.com/11241069-oss/DESWEB_CARWASH.git; cd DESWEB_CARWASH; npm install; npm run dev` |
 
-<details>
-<summary>Production build &amp; step-by-step commands</summary>
+### Production Build (`dist/`)
 
-```bash
-git clone https://github.com/11241069-oss/DESWEB_CARWASH.git
-cd DESWEB_CARWASH
-npm install
-npm run dev
+~~~bash
 npm run build
+~~~
 
 ---
 
+## 🌐 Deployment (InfinityFree)
+1. Jalankan `npm run build` untuk menghasilkan folder `dist/`.
+2. Unggah seluruh isi di dalam `dist/` (termasuk `index.html`, `assets/`, dan aset dari `public/`) ke direktori `htdocs` di hosting.
+3. Lakukan *hard refresh* (`Ctrl + F5`) saat mengecek perubahan tampilan.
